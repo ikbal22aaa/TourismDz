@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679293604736",
+    "project_id": "tourismdz-e3023",
+    "storage_bucket": "tourismdz-e3023.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679293604736:android:762d460341e278ce112765",
+        "android_client_info": {
+          "package_name": "com.tourismdz.tourism_dz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADI7q6iQmhVeieOb8xuq5M7WuqWrT_u5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
